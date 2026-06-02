@@ -11,7 +11,7 @@
 **App de rastreamento de hábitos com streak, gráficos de progresso e persistência offline.**  
 Construído com React 18 + Vite + Tailwind CSS + Recharts.
 
-[🌐 Ver ao vivo](https://danielamarallopescosta.github.io/habit-tracker) · [📧 Contato](mailto:danielamarallopescosta@gmail.com)
+[🌐 Ver ao vivo](https://habitflow-ten-omega.vercel.app) · [📧 Contato](mailto:danielamarallopescosta@gmail.com)
 
 </div>
 
